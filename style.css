@@ -911,7 +911,13 @@
   font-size: 0.9rem;
 }
 
-
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #f9f9f9;
+  --navbar-bg: #ffffff;
+  --section-bg: #ffffff;
+}
 
 
 /* MOBILE */
@@ -944,11 +950,30 @@
     flex-direction: column;
     text-align: center;
   }
-
-  .image{
-    width: 100%;
-
+  .hero-image img{
+    display: none;
   }
+
+  .hero-content h1{
+    font-size: 3.4rem;
+  }
+  .hero-content p{
+    font-size: 1.3rem;
+  }
+
+  .hero-buttons{
+    justify-content: center;
+    
+  }
+
+  .hero-buttons .btn{
+   font-size: 16px;
+    width: 100%;
+    text-align: center;
+  }
+
+ 
+
   .banner-grid{
     grid-template-columns: 1fr;
   }
